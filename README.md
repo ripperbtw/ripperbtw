@@ -1,38 +1,22 @@
-## Привет, я Альберт Намсараев 👋
+# Albert Namsaraev
 
-Начинающий специалист по отчётности. Ищу удалённую частичную занятость или проектную работу в роли **Reporting Analyst / Junior Data Reporting Specialist**: регулярные отчёты, Excel/Google Таблицы, SQL, проверка качества данных.
+<h3><img src="https://img.shields.io/badge/SKILLS-1D4ED8?style=flat-square" alt="Skills" /></h3>
 
-Мне важно, чтобы отчёт можно было объяснить и сверить: я явно фиксирую определения показателей, проверяю исходные строки и сверяю итоги разных разрезов.
+- **Excel:** formulas, tables, data validation, charts, QA checks.
+- **SQL:** CTEs, joins, window functions, views, SQLite.
+- **Reporting:** KPI definitions, monthly and weekly trends, reconciliation.
+- **AI tools:** DeepSeek, Claude.
+- **Languages:** Russian (native), English (B2).
 
-### Что умею
+<h3><img src="https://img.shields.io/badge/PROJECTS-1D4ED8?style=flat-square" alt="Projects" /></h3>
 
-- **Excel / Google Таблицы:** `SUMIFS`, `COUNTIFS`, `INDEX/MATCH`, `IFERROR`, проверка данных, таблицы, диаграммы, условное форматирование.
-- **SQL:** `SELECT`, `JOIN`, `GROUP BY`, CTE, оконные функции, очищенная витрина и контроль качества на SQLite.
-- **Отчётность:** KPI, план-факт, динамика месяц к месяцу и неделя к неделе, скользящее среднее.
-- **Контроль:** поиск дублей, пропусков и логических ошибок; сверка недель с месяцами; понятные ограничения и вопросы бизнесу.
-- **ИИ-инструменты:** DeepSeek и Claude — черновики, поиск и проверка; итоговые цифры перепроверяю вручную.
+- [CRM Sales Dashboard — Excel](https://github.com/ripperbtw/reporting-analyst-portfolio/tree/main/excel-report)  
+  Sales KPIs, three charts, weekly report and data-quality checks on 8,800 CRM opportunities.
 
-### Учебные проекты
+- [CRM Sales Reporting — SQL](https://github.com/ripperbtw/reporting-analyst-portfolio/tree/main/sql-reporting)  
+  SQLite reporting layer: monthly and weekly KPIs, office, product, manager and sector reports.
 
-| Проект | Что показывает |
-|---|---|
-| [Дашборд продаж в Excel](https://github.com/ripperbtw/reporting-analyst-portfolio/tree/main/excel-report) | Еженедельный и месячный отчёт на 570 синтетических строках: KPI, 3 диаграммы, план-факт по 8 менеджерам, 12 правил QA и сверка недель с месяцами |
-| [SQL-отчёт и витрина продаж](https://github.com/ripperbtw/reporting-analyst-portfolio/tree/main/sql-reporting) | SQLite: очистка 570 строк, месячные и недельные KPI, регионы, категории, план-факт, 7 автотестов |
-
-**Коротко о результате:** 570 исходных строк → 559 валидных → 11 проблемных исключены; выручка за период 1 396 971,10 ₽; ноябрь 341 441,95 ₽ (89,6% плана). Excel и SQL независимо дают одинаковые итоги; расхождение недельной сверки — 0 ₽.
-
-### Сейчас
-
-- Рассматриваю **part-time 10–15 часов в неделю** онлайн и разовые проекты по отчётности.
-- Часовой пояс: **Харбин, UTC+8**; могу пересекаться по времени с Москвой.
-- Учусь в **Harbin Institute of Technology (HIT)**, английский — **B2**.
-- Планы: **Power BI** и автоматизация отчётности.
-
-### Контакты
+<h3><img src="https://img.shields.io/badge/CONTACTS-1D4ED8?style=flat-square" alt="Contacts" /></h3>
 
 - Telegram: [@matierepremiere](https://t.me/matierepremiere)
 - GitHub: [@ripperbtw](https://github.com/ripperbtw)
-
----
-
-*Учебные проекты используют синтетические данные; компания и показатели в них вымышлены.*
