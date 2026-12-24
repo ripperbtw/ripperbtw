@@ -1,5 +1,7 @@
 # Albert Namsaraev
 
+**About:** Business management student at HIT (Harbin Institute of Technology).
+
 <h3><img src="https://img.shields.io/badge/SKILLS-1D4ED8?style=flat-square" alt="Skills" /></h3>
 
 - **Excel + Power Query:** transformations, PivotTables, formulas, data validation, charts, QA checks.
@@ -19,5 +21,6 @@
 
 <h3><img src="https://img.shields.io/badge/CONTACTS-1D4ED8?style=flat-square" alt="Contacts" /></h3>
 
+- Email: [matierepremieree@gmail.com](mailto:matierepremieree@gmail.com)
 - Telegram: [@matierepremiere](https://t.me/matierepremiere)
 - GitHub: [@ripperbtw](https://github.com/ripperbtw)
