@@ -2,19 +2,20 @@
 
 <h3><img src="https://img.shields.io/badge/SKILLS-1D4ED8?style=flat-square" alt="Skills" /></h3>
 
-- **Excel:** formulas, tables, data validation, charts, QA checks.
+- **Excel + Power Query:** transformations, PivotTables, formulas, data validation, charts, QA checks.
 - **SQL:** CTEs, joins, window functions, views, SQLite.
+- **BI:** Power BI, DAX measures, slicers, interactive reports.
 - **Reporting:** KPI definitions, monthly and weekly trends, reconciliation.
 - **AI tools:** DeepSeek, Claude.
 - **Languages:** Russian (native), English (B2).
 
 <h3><img src="https://img.shields.io/badge/PROJECTS-1D4ED8?style=flat-square" alt="Projects" /></h3>
 
-- [CRM Sales Dashboard — Excel](https://github.com/ripperbtw/reporting-analyst-portfolio/tree/main/excel-report)  
-  Sales KPIs, three charts, weekly report and data-quality checks on 8,800 CRM opportunities.
+- [CRM Sales Dashboard — Excel + Power Query](https://github.com/ripperbtw/reporting-analyst-portfolio/tree/main/excel-report)  
+  Power Query, 8 PivotTables, 3 charts, a month slicer and QA checks on 8,800 CRM opportunities.
 
-- [CRM Sales Reporting — SQL](https://github.com/ripperbtw/reporting-analyst-portfolio/tree/main/sql-reporting)  
-  SQLite reporting layer: monthly and weekly KPIs, office, product, manager and sector reports.
+- [CRM Sales Reporting — SQL + Power BI](https://github.com/ripperbtw/reporting-analyst-portfolio/tree/main/sql-reporting)  
+  SQLite reporting mart, 6 DAX measures and an interactive Power BI dashboard.
 
 <h3><img src="https://img.shields.io/badge/CONTACTS-1D4ED8?style=flat-square" alt="Contacts" /></h3>
 
