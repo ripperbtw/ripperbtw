@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-hero.png" width="100%" alt="Royal-blue portfolio banner: Albert Namsaraev, data analytics, reporting, business intelligence and data quality.">
+  <img src="assets/profile-hero.png" width="100%" alt="Royal-blue banner: Albert Namsaraev — BI and reporting contractor for async, project-based work. Automated Power BI dashboards and payment reconciliation, delivered to spec.">
 </p>
 
 <p align="center">
@@ -15,20 +15,19 @@
 ## About
 
 Business Management student at Harbin Institute of Technology (HIT). I build
-practical analytics projects that turn raw data into clear, checked reports —
-from Excel and Power Query dashboards to SQL reporting models, Power BI reports
-and a payment reconciliation audit.
+automated Power BI dashboards, CRM reporting and payment reconciliation — from
+raw data to checked outputs, delivered to spec.
 
-Open to remote part-time roles, project-based work, and junior data/BI opportunities.
+Available for async, project-based BI & reporting work.
 Based in Harbin, China · Russian (native) · English (B2).
 
 ## Featured Projects
 
-[![Project 01 — CRM Sales Dashboard. Royal-blue card with $10,005,534 won revenue, 63.2% win rate and a $0.00 weekly reconciliation difference.](assets/project-01.png)](https://github.com/ripperbtw/excel-crm-sales-dashboard)
+[![Project 01 — Payment Reconciliation Audit. Royal-blue card with 732 orders reconciled, 48 exceptions requiring review and $33,724.55 estimated exposure.](assets/project-01.png)](https://github.com/ripperbtw/payment-reconciliation-audit)
 
-[![Project 02 — CRM Sales Reporting. Royal-blue card with 6,711 closed deals, $1,131,573 December revenue and 78.5% win rate.](assets/project-02.png)](https://github.com/ripperbtw/crm-sales-reporting-powerbi)
+[![Project 02 — Automated CRM Reporting. Royal-blue card with 6,711 closed deals, $1,131,573 December revenue and 78.5% win rate.](assets/project-02.png)](https://github.com/ripperbtw/crm-sales-reporting-powerbi)
 
-[![Project 03 — Payment Reconciliation & Data Quality Audit. Royal-blue card with 732 orders, 48 exceptions and $33,724.55 estimated exposure.](assets/project-03.png)](https://github.com/ripperbtw/payment-reconciliation-audit)
+[![Project 03 — Sales & KPI Dashboard. Royal-blue card with $10,005,534 won revenue, 63.2% win rate and a $0.00 weekly reconciliation difference.](assets/project-03.png)](https://github.com/ripperbtw/excel-crm-sales-dashboard)
 
 The [portfolio hub](https://github.com/ripperbtw/reporting-analyst-portfolio)
 brings the projects together with their full documentation, outputs and
@@ -36,7 +35,7 @@ reproducibility notes.
 
 ## Toolkit
 
-- **Spreadsheets & BI:** Excel, Power Query, PivotTables, PivotCharts, Power BI, DAX
+- **BI & reporting:** Power BI, DAX, Excel, Power Query, PivotTables, PivotCharts
 - **Data & code:** SQL, SQLite, Python, Git, GitHub
 - **Analytics:** KPI reporting, data-quality checks, reconciliation, exception analysis
 - **AI tools:** DeepSeek, Claude
