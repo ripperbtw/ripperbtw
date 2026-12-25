@@ -8,7 +8,7 @@ that can be checked, explained and used. My portfolio covers Excel and Power
 Query, SQL and SQLite, Power BI and DAX, and a payment reconciliation audit
 built with SQL and Python.
 
-Open to internships in business analysis, reporting and data quality. Based in
+Open to remote part-time roles, project-based work, and junior data/BI opportunities. Based in
 Harbin, China · Russian (native) · English (B2).
 
 **[Portfolio](https://github.com/ripperbtw/reporting-analyst-portfolio)** · [Payment reconciliation audit](https://github.com/ripperbtw/reporting-analyst-portfolio/tree/main/reconciliation-audit)
