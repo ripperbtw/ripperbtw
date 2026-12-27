@@ -29,6 +29,8 @@ Based in Harbin, China · Russian (native) · English (B2).
 
 [![Project 03 — Sales & KPI Dashboard. Royal-blue card with $10,005,534 won revenue, 63.2% win rate and a $0.00 weekly reconciliation difference.](assets/project-03.png)](https://github.com/ripperbtw/excel-crm-sales-dashboard)
 
+[![Project 04 — Weekly KPI Digest. Royal-blue card with −10.8% Week 21 revenue change, 10.9% return rate and 3 exception flags.](assets/project-04.png)](https://github.com/ripperbtw/weekly-kpi-digest)
+
 The [portfolio hub](https://github.com/ripperbtw/reporting-analyst-portfolio)
 brings the projects together with their full documentation, outputs and
 reproducibility notes.
