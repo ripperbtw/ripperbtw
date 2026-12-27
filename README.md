@@ -38,7 +38,6 @@ reproducibility notes.
 - **BI & reporting:** Power BI, DAX, Excel, Power Query, PivotTables, PivotCharts
 - **Data & code:** SQL, SQLite, Python, Git, GitHub
 - **Analytics:** KPI reporting, data-quality checks, reconciliation, exception analysis
-- **AI tools:** DeepSeek, Claude
 - **Languages:** Russian (native), English (B2)
 
 ## Contact
