@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-hero.png" width="100%" alt="Royal-blue banner: Albert Namsaraev — BI and reporting contractor for async, project-based work. Automated Power BI dashboards and payment reconciliation, delivered to spec.">
+  <img src="assets/profile-hero.png" width="100%" alt="Royal-blue banner: Albert Namsaraev — BI and reporting contractor, available for projects. Delivers automated dashboards, reporting automation and data-quality audits with fixed scope and clear handoff.">
 </p>
 
 <p align="center">
@@ -30,6 +30,8 @@ Based in Harbin, China · Russian (native) · English (B2).
 [![Project 03 — Sales & KPI Dashboard. Royal-blue card with $10,005,534 won revenue, 63.2% win rate and a $0.00 weekly reconciliation difference.](assets/project-03.png)](https://github.com/ripperbtw/excel-crm-sales-dashboard)
 
 [![Project 04 — Weekly KPI Digest. Royal-blue card with −10.8% Week 21 revenue change, 10.9% return rate and 3 exception flags.](assets/project-04.png)](https://github.com/ripperbtw/weekly-kpi-digest)
+
+[![Project 05 — Basket Lab. Royal-blue card with 720 synthetic receipts, 10 strong product duos and a 3.37× top lift for Bread + Butter.](assets/project-05.png)](https://github.com/ripperbtw/basket-lab)
 
 The [portfolio hub](https://github.com/ripperbtw/reporting-analyst-portfolio)
 brings the projects together with their full documentation, outputs and
